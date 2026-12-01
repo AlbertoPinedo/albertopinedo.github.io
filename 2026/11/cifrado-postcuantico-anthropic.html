@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cifrado post-cuántico | Technologia cum Fide</title>
+  <title>¿Está en peligro el cifrado post-cuántico tras el anuncio de Anthropic? | Technologia cum Fide</title>
   <meta name="description" content="Lo que ha hecho Anthropic es descubrir un nuevo algoritmo cuántico que aprovecha la estructura algebraica de determinados tipos de retículas para resolver ciertos problemas matemáticos y lo hace de una forma asintóticamente mucho más eficiente.">
-  <meta property="og:title" content="Cifrado post-cuántico">
+  <meta property="og:title" content="¿Está en peligro el cifrado post-cuántico tras el anuncio de Anthropic?">
   <meta property="og:description" content="Lo que ha hecho Anthropic es descubrir un nuevo algoritmo cuántico que aprovecha la estructura algebraica de determinados tipos de retículas para resolver ciertos problemas matemáticos y lo hace de una forma asintóticamente mucho más eficiente.">
   <meta property="og:type" content="article">
   <script>
@@ -131,6 +131,8 @@
     .legend { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: var(--cp-text-muted); }
     .legend strong { color: var(--cp-accent); }
     .formula { font-family: Consolas, "Courier New", Courier, monospace; overflow-wrap: anywhere; }
+    .references { font-size: 16px; overflow-wrap: anywhere; }
+    .references li { margin-bottom: 12px; }
     .bar-row { margin: 24px 0; font-size: 14px; }
     .bar-label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-bottom: 8px; }
     .track { height: 16px; background: var(--cp-surface-soft); border: 1px solid var(--cp-border); border-radius: 4px; overflow: hidden; }
@@ -166,7 +168,7 @@
   <main id="contenido" class="wrap">
     <div class="hero">
       <div>
-        <h1>Cifrado post-cuántico</h1>
+        <h1>¿Está en peligro el cifrado post-cuántico tras el anuncio de Anthropic?</h1>
       </div>
       <svg class="hero-art" viewBox="0 0 320 320" role="img" aria-labelledby="hero-title">
         <title id="hero-title">Una retícula de puntos con una nueva ruta destacada</title>
@@ -190,6 +192,7 @@
         <a href="#hallazgo">03 / El descubrimiento</a>
         <a href="#escala">04 / ¿Es importante?</a>
         <a href="#implicaciones">05 / Las implicaciones</a>
+        <a href="#enlaces">Enlaces</a>
       </nav>
       <article>
         <section id="origen">
@@ -293,6 +296,20 @@
           <p>Es como cuando Shor hizo su descubrimiento en 1994, en ambos casos se identifica una forma de utilizar la computación cuántica para reducir la complejidad de problemas matemáticos sobre los que se fundamenta la seguridad criptográfica. Pero hay una diferencia, mientras que el algoritmo de Shor representó y representa una amenaza directa para sistemas como RSA, el descubrimiento de Anthropic todavía no proporciona una ventaja práctica frente a los estándares postcuánticos actuales.</p>
           <p>Lo intrigante ahora es saber hasta qué punto podrá optimizarse este nuevo algoritmo, especialmente teniendo en cuenta la creciente capacidad de la inteligencia artificial para realizar investigación matemática.</p>
           <p>El descubrimiento no constituye una amenaza inmediata para la seguridad informática, pero sí pone de relieve una nueva incertidumbre sobre la robustez a largo plazo de algunos de los sistemas diseñados precisamente para protegernos frente a la computación cuántica.</p>
+        </section>
+        <section id="enlaces" class="references">
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="https://x.com/AnthropicAI/status/2127538548119339339">Anuncio de Anthropic en X (Twitter)</a></li>
+            <li><a href="https://cirg.org/statements/1/">Comunicado del Cryptography Incident Review Group (CIRG)</a></li>
+          </ul>
+          <h3>Los cuatro papers en GitHub</h3>
+          <ol>
+            <li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" lang="en">Galactic quasi-polynomial quantum algorithms for integral and module lattices</a></li>
+            <li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/02-search-svp-to-sis-and-lwe.pdf" lang="en">Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP</a></li>
+            <li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/03-converse-of-the-dual-attack.pdf" lang="en">A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates</a></li>
+            <li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/04-pke-from-gapsvp-classical.pdf" lang="en">Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus</a></li>
+          </ol>
         </section>
       </article>
     </div>
